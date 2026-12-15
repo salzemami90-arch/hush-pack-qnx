@@ -73,3 +73,9 @@ The reference setup is macOS on Apple silicon with Python 3, QEMU x86 system emu
 ## Source and dependencies
 
 This repository contains only the standalone simulation, tests, user interface and selected synthetic results. The QNX SDK and runtime require a separate license. Keep build outputs, session logs, runtime disks, credentials and QNX license files out of the repository.
+
+## License
+
+This standalone QNX simulation is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). You may use, modify and redistribute it under the terms of that license. It comes without warranty.
+
+The QNX SDK and runtime are separate dependencies. They are not included in this repository or covered by this license.
