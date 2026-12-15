@@ -1,0 +1,22 @@
+{
+  "id": "hush",
+  "name": "Hush Pack",
+  "port": 8962,
+  "actions": [
+    "start",
+    "bark_start",
+    "activity_start",
+    "leash_start",
+    "outing_start",
+    "outing_mode",
+    "outing_end",
+    "home_start",
+    "home_end",
+    "home_save",
+    "home_window",
+    "home_range",
+    "recall",
+    "lost_start",
+    "lost_end"
+  ]
+}

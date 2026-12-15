@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hush Pack · Find, Train, Monitor, Protect</title>
+<link href="/focus.css" rel="stylesheet"><script defer src="/focus.js"></script></head>
+<body>
+<header><nav><strong><svg width="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="14" fill="#5539be"/><g fill="white" transform="rotate(-13 20 20)"><ellipse cx="10" cy="15" rx="3" ry="4.5"/><ellipse cx="17" cy="10" rx="3" ry="4.5"/><ellipse cx="25" cy="11" rx="3" ry="4.5"/><ellipse cx="31" cy="17" rx="3" ry="4.5"/><path d="M10 27c0-4 6-10 10-10s10 6 10 10c0 8-6 3-10 3s-10 5-10-3"/></g></svg>Hush Pack</strong>
+<div><span id="connection">Connecting</span><a href="/stress">Clock test</a><a href="/lab#home">Home Mode</a><a class="link" href="/lab">All modes ↗</a></div></nav></header>
+<main>
+<div class="pack-tools" role="navigation" aria-label="Explore Hush Pack">
+<a href="/lab#lost"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span><b>Find</b><em>Last known location</em></span></a>
+<a href="/lab#training"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="8"/><path d="M10 2h4M12 2v4m6 2 2-2m-8 8 3-4"/></svg><span><b>Train</b><em>Recall and return</em></span></a>
+<a href="/lab#activity"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg><span><b>Monitor</b><em>Activity and pulse</em></span></a>
+<a href="#protect" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-2 2-5 3-9 4v5c0 5 5 9 9 11 4-2 9-6 9-11V6c-4-1-7-2-9-4Z"/><path d="m8 12 3 3 5-6"/></svg><span><b>Protect</b><em>Bark alerts</em></span></a>
+</div>
+<div class="head" id="protect" tabindex="-1"><div><small>BARK ALERTS &nbsp; / &nbsp; FOUR VIRTUAL COLLARS</small><h1>Who barked first?</h1></div>
+<button id="play" disabled>▶ &nbsp; Play 7 seconds</button></div>
+<div class="choices" aria-label="Bark timing scenarios">
+<button data-case="4" aria-pressed="true">Bella · late report</button><button data-case="5" aria-pressed="false">Late + 20 ms</button><button data-case="0" aria-pressed="false">40 ms apart</button><button data-case="2" aria-pressed="false">Reverse order</button><button data-case="3" aria-pressed="false">20 ms apart</button><button data-case="1" aria-pressed="false">Same instant</button>
+</div><div id="notice" role="alert" hidden></div>
+<section>
+<article id="call" class="wait"><div class="label"><small id="pairLabel">FIRST PAIR</small><span id="run">Ready</span></div>
+<div aria-live="polite"><h2 id="result">Waiting for a bark</h2><p id="detail">Play a scene to compare the first two collars.</p></div>
+<div class="zoom" id="zoom"></div></article>
+<article class="feed"><div class="label"><h3 id="feedTitle">Live alerts</h3><small id="stream">CONNECTING</small></div>
+<div id="alerts" role="log" aria-live="polite"></div></article>
+</section>
+<article class="chart"><div class="label"><h3 id="timelineTitle">Pack timeline</h3><span id="progress">0.00 / 7 s</span></div>
+<div id="tracks"></div>
+<div class="ticks"><div></div><div><span>0 s</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7 s</span></div><div></div></div>
+<div class="foot"><span id="rule">Each bar is one bark episode.</span><span id="n"></span></div>
+</article>
+<details><summary>Inspect QNX timing</summary><p id="explain"></p><div class="scroll"><table><thead><tr><th>Collar</th><th>Bark onset</th><th>Sample arrived</th><th>End</th><th>Span</th><th>Onset to detection</th></tr></thead><tbody id="history"></tbody></table></div></details>
+<footer><span>Simulated signals · Browser alerts only · No microphone</span><span id="os"></span></footer>
+</main></body></html>

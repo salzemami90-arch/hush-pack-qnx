@@ -1,0 +1,354 @@
+{
+  "status": "passed",
+  "project": "hush",
+  "run": "stress-20261213T212454-251774Z",
+  "stages": [
+    {
+      "kind": "stage",
+      "stage": "sync",
+      "trials": 0,
+      "offsets": [
+        1500,
+        -740,
+        -1200,
+        330
+      ],
+      "ppm": [
+        320,
+        -175,
+        -250,
+        90
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 0,
+      "replays": 0,
+      "starts": 0,
+      "first_report": "none",
+      "decision": "pending",
+      "gap_us": 0,
+      "limit_us": 0,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "offline",
+      "trials": 0,
+      "offsets": [
+        1500,
+        -740,
+        -1200,
+        330
+      ],
+      "ppm": [
+        320,
+        -175,
+        -250,
+        90
+      ],
+      "offline": 1,
+      "cached": 36,
+      "missing": 0,
+      "replays": 0,
+      "starts": 1,
+      "first_report": "Brave",
+      "decision": "pending",
+      "gap_us": 0,
+      "limit_us": 0,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "buffer",
+      "trials": 0,
+      "offsets": [
+        1500,
+        -740,
+        -1200,
+        330
+      ],
+      "ppm": [
+        320,
+        -175,
+        -250,
+        90
+      ],
+      "offline": 1,
+      "cached": 125,
+      "missing": 0,
+      "replays": 0,
+      "starts": 1,
+      "first_report": "Brave",
+      "decision": "pending",
+      "gap_us": 0,
+      "limit_us": 0,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "corrected",
+      "trials": 0,
+      "offsets": [
+        1500,
+        -740,
+        -1200,
+        330
+      ],
+      "ppm": [
+        320,
+        -175,
+        -250,
+        90
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 0,
+      "replays": 1,
+      "starts": 2,
+      "first_report": "Brave",
+      "decision": "Bella",
+      "gap_us": 40273,
+      "limit_us": 21214,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "uncertain",
+      "trials": 1,
+      "offsets": [
+        1500,
+        -740,
+        -1200,
+        330
+      ],
+      "ppm": [
+        320,
+        -175,
+        -250,
+        90
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 0,
+      "replays": 1,
+      "starts": 2,
+      "first_report": "Brave",
+      "decision": "uncertain",
+      "gap_us": 20273,
+      "limit_us": 21212,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "lost",
+      "trials": 2,
+      "offsets": [
+        1500,
+        -740,
+        -1200,
+        330
+      ],
+      "ppm": [
+        320,
+        -175,
+        -250,
+        90
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 125,
+      "replays": 1,
+      "starts": 1,
+      "first_report": "Brave",
+      "decision": "incomplete",
+      "gap_us": 0,
+      "limit_us": 0,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "load",
+      "trials": 40,
+      "offsets": [
+        -1618,
+        -711,
+        196,
+        1103
+      ],
+      "ppm": [
+        -185,
+        8,
+        201,
+        394
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 0,
+      "replays": 1,
+      "starts": 4,
+      "first_report": "Estella",
+      "decision": "Estella",
+      "gap_us": 40271,
+      "limit_us": 21206,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "load",
+      "trials": 80,
+      "offsets": [
+        -1339,
+        -432,
+        475,
+        1382
+      ],
+      "ppm": [
+        133,
+        326,
+        -382,
+        -189
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 0,
+      "replays": 1,
+      "starts": 4,
+      "first_report": "Estella",
+      "decision": "Estella",
+      "gap_us": 40273,
+      "limit_us": 21207,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "load",
+      "trials": 120,
+      "offsets": [
+        -1060,
+        -153,
+        754,
+        1661
+      ],
+      "ppm": [
+        -450,
+        -257,
+        -64,
+        129
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 0,
+      "replays": 1,
+      "starts": 4,
+      "first_report": "Estella",
+      "decision": "Estella",
+      "gap_us": 39283,
+      "limit_us": 21207,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "load",
+      "trials": 160,
+      "offsets": [
+        -781,
+        126,
+        1033,
+        -1661
+      ],
+      "ppm": [
+        -132,
+        61,
+        254,
+        447
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 0,
+      "replays": 1,
+      "starts": 4,
+      "first_report": "Estella",
+      "decision": "Estella",
+      "gap_us": 40273,
+      "limit_us": 21206,
+      "errors": 0
+    },
+    {
+      "kind": "stage",
+      "stage": "load",
+      "trials": 200,
+      "offsets": [
+        -502,
+        405,
+        1312,
+        -1382
+      ],
+      "ppm": [
+        186,
+        379,
+        -329,
+        -136
+      ],
+      "offline": 0,
+      "cached": 0,
+      "missing": 0,
+      "replays": 1,
+      "starts": 4,
+      "first_report": "Estella",
+      "decision": "Estella",
+      "gap_us": 40362,
+      "limit_us": 21207,
+      "errors": 0
+    }
+  ],
+  "image_sha256": "f058441dc9b362b63fbd378fa27fbd4390854a637a4ecf6c58a73467af057fbc",
+  "guest": {
+    "kind": "guest",
+    "project": "hush",
+    "os": "QNX",
+    "release": "8.0.0",
+    "machine": "x86pc",
+    "cycles_per_us": 1000.2,
+    "ipc": "MsgSend/MsgReceive/MsgReply"
+  },
+  "result": {
+    "kind": "result",
+    "project": "hush",
+    "pass": true,
+    "trials": 200,
+    "frames": 60000,
+    "slots": 240000,
+    "received": 235000,
+    "missing": 5000,
+    "restored": 10000,
+    "replays": 200,
+    "offline": 120,
+    "rejoined": 120,
+    "withheld": 120,
+    "corrected": 40,
+    "uncertain": 40,
+    "incomplete": 40,
+    "starts": 760,
+    "stops": 760,
+    "offline_by_collar": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "first_by_collar": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "max_error_us": 834,
+    "errors": 0,
+    "budget_us": 20000,
+    "over_budget": 0,
+    "p50_us": 8.998,
+    "p95_us": 10.998,
+    "p99_us": 18.996,
+    "max_us": 581.884
+  }
+}

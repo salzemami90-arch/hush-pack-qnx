@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hush Pack · Stress test</title><link rel="stylesheet" href="/stress.css"><script defer src="/stress.js"></script></head>
+<body class="hush"><main>
+<header><a href="/" aria-label="Back to Hush Pack">‹ &nbsp; Hush Pack</a><span id="system">Local simulation</span></header>
+<section class="hero"><div><b class="caption">200 trials · 4 virtual collars</b><h1>Who barked first?</h1><p>Bella goes offline. Brave reports first. Can four different clocks tell us what happened?</p></div><button id="start" disabled>Run stress test</button></section>
+<div id="state" role="status">Checking the local bridge…</div>
+<div id="meters" class="meters"></div>
+<div id="review" hidden><div class="row"><b class="caption" id="mode">Live sample</b><span id="counter"></span></div><nav id="nav" aria-label="Inspect a sample"></nav><section id="view"></section></div>
+<details id="proof" hidden><summary>View the QNX measurements</summary><div id="data"></div></details>
+<footer>Simulated collars · Isolated QEMU guest · Timing covers the guest worker and message round trip only.</footer>
+</main></body></html>
